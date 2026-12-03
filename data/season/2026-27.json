@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-02T04:15Z",
+ "updated": "2026-12-03T08:53Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -49,89 +49,125 @@
    {
     "rank": 1,
     "team": "Arsenal",
-    "p": 12,
+    "p": 13,
     "w": 9,
-    "d": 2,
+    "d": 3,
     "l": 1,
-    "gf": 19,
-    "ga": 9,
-    "pts": 29,
+    "gf": 20,
+    "ga": 10,
+    "pts": 30,
     "zone": "Champions League"
    },
    {
     "rank": 2,
     "team": "Manchester City",
-    "p": 12,
-    "w": 7,
+    "p": 13,
+    "w": 8,
     "d": 2,
     "l": 3,
-    "gf": 24,
+    "gf": 26,
     "ga": 16,
-    "pts": 23,
+    "pts": 26,
     "zone": "Champions League"
    },
    {
     "rank": 3,
-    "team": "Brighton & Hove Albion",
-    "p": 12,
+    "team": "Liverpool",
+    "p": 13,
     "w": 7,
-    "d": 1,
-    "l": 4,
-    "gf": 26,
-    "ga": 10,
-    "pts": 22,
+    "d": 4,
+    "l": 2,
+    "gf": 21,
+    "ga": 12,
+    "pts": 25,
     "zone": "Champions League"
    },
    {
     "rank": 4,
-    "team": "Liverpool",
-    "p": 12,
-    "w": 6,
-    "d": 4,
-    "l": 2,
-    "gf": 19,
-    "ga": 11,
-    "pts": 22,
+    "team": "Brighton & Hove Albion",
+    "p": 13,
+    "w": 7,
+    "d": 2,
+    "l": 4,
+    "gf": 26,
+    "ga": 10,
+    "pts": 23,
     "zone": "Champions League"
    },
    {
     "rank": 5,
     "team": "AFC Bournemouth",
-    "p": 12,
+    "p": 13,
     "w": 6,
-    "d": 3,
+    "d": 4,
     "l": 3,
     "gf": 20,
     "ga": 15,
-    "pts": 21,
+    "pts": 22,
     "zone": "Europa League"
    },
    {
     "rank": 6,
     "team": "Brentford",
-    "p": 12,
+    "p": 13,
     "w": 5,
-    "d": 5,
+    "d": 6,
     "l": 2,
-    "gf": 24,
-    "ga": 11,
-    "pts": 20,
+    "gf": 25,
+    "ga": 12,
+    "pts": 21,
     "zone": null
    },
    {
     "rank": 7,
     "team": "Leeds United",
-    "p": 12,
+    "p": 13,
     "w": 5,
     "d": 5,
-    "l": 2,
+    "l": 3,
     "gf": 17,
-    "ga": 9,
+    "ga": 11,
     "pts": 20,
     "zone": null
    },
    {
     "rank": 8,
+    "team": "Chelsea",
+    "p": 13,
+    "w": 6,
+    "d": 1,
+    "l": 6,
+    "gf": 24,
+    "ga": 24,
+    "pts": 19,
+    "zone": null
+   },
+   {
+    "rank": 9,
+    "team": "Newcastle United",
+    "p": 13,
+    "w": 5,
+    "d": 4,
+    "l": 4,
+    "gf": 18,
+    "ga": 19,
+    "pts": 19,
+    "zone": null
+   },
+   {
+    "rank": 10,
+    "team": "Hull City",
+    "p": 13,
+    "w": 4,
+    "d": 6,
+    "l": 3,
+    "gf": 17,
+    "ga": 14,
+    "pts": 18,
+    "zone": null
+   },
+   {
+    "rank": 11,
     "team": "Tottenham Hotspur",
     "p": 12,
     "w": 5,
@@ -143,63 +179,27 @@
     "zone": null
    },
    {
-    "rank": 9,
-    "team": "Hull City",
-    "p": 12,
-    "w": 4,
-    "d": 5,
-    "l": 3,
-    "gf": 16,
-    "ga": 13,
-    "pts": 17,
-    "zone": null
-   },
-   {
-    "rank": 10,
-    "team": "Everton",
-    "p": 12,
-    "w": 4,
-    "d": 5,
-    "l": 3,
-    "gf": 13,
-    "ga": 15,
-    "pts": 17,
-    "zone": null
-   },
-   {
-    "rank": 11,
-    "team": "Chelsea",
-    "p": 12,
-    "w": 5,
-    "d": 1,
-    "l": 6,
-    "gf": 22,
-    "ga": 23,
-    "pts": 16,
-    "zone": null
-   },
-   {
     "rank": 12,
-    "team": "Newcastle United",
-    "p": 12,
+    "team": "Aston Villa",
+    "p": 13,
     "w": 4,
-    "d": 4,
-    "l": 4,
-    "gf": 16,
-    "ga": 18,
-    "pts": 16,
+    "d": 6,
+    "l": 3,
+    "gf": 18,
+    "ga": 20,
+    "pts": 18,
     "zone": null
    },
    {
     "rank": 13,
-    "team": "Aston Villa",
-    "p": 12,
-    "w": 3,
-    "d": 6,
-    "l": 3,
-    "gf": 16,
-    "ga": 19,
-    "pts": 15,
+    "team": "Everton",
+    "p": 13,
+    "w": 4,
+    "d": 5,
+    "l": 4,
+    "gf": 14,
+    "ga": 17,
+    "pts": 17,
     "zone": null
    },
    {
@@ -217,13 +217,13 @@
    {
     "rank": 15,
     "team": "Nottingham Forest",
-    "p": 12,
+    "p": 13,
     "w": 3,
-    "d": 3,
+    "d": 4,
     "l": 6,
-    "gf": 12,
-    "ga": 17,
-    "pts": 12,
+    "gf": 13,
+    "ga": 18,
+    "pts": 13,
     "zone": null
    },
    {
@@ -253,36 +253,36 @@
    {
     "rank": 18,
     "team": "Sunderland",
-    "p": 12,
+    "p": 13,
     "w": 2,
     "d": 3,
-    "l": 7,
-    "gf": 8,
-    "ga": 19,
+    "l": 8,
+    "gf": 9,
+    "ga": 21,
     "pts": 9,
     "zone": "Relegation"
    },
    {
     "rank": 19,
     "team": "Manchester United",
-    "p": 12,
+    "p": 13,
     "w": 1,
     "d": 5,
-    "l": 6,
-    "gf": 14,
-    "ga": 27,
+    "l": 7,
+    "gf": 15,
+    "ga": 29,
     "pts": 8,
     "zone": "Relegation"
    },
    {
     "rank": 20,
     "team": "Crystal Palace",
-    "p": 12,
+    "p": 13,
     "w": 2,
     "d": 1,
-    "l": 9,
-    "gf": 14,
-    "ga": 30,
+    "l": 10,
+    "gf": 15,
+    "ga": 32,
     "pts": 7,
     "zone": "Relegation"
    }
@@ -12418,18 +12418,455 @@
    "espn": "eng.1",
    "round": "",
    "kick": "2026-12-02T20:15Z",
-   "state": "scheduled",
+   "state": "finished",
    "home": "Newcastle United",
    "away": "Manchester United",
-   "hg": null,
-   "ag": null,
+   "hg": 2,
+   "ag": 1,
    "pens": null,
    "venue": "St James' Park",
    "city": "Newcastle-upon-Tyne",
-   "att": null,
+   "att": 52627,
    "neutral": false,
    "note": null,
-   "comp": "premier-league"
+   "comp": "premier-league",
+   "goals": [
+    {
+     "min": "30",
+     "team": "Newcastle United",
+     "player": "Harvey Barnes",
+     "assist": "Malick Thiaw",
+     "kind": "Goal"
+    },
+    {
+     "min": "85",
+     "team": "Newcastle United",
+     "player": "Harvey Barnes",
+     "assist": "Anthony Elanga",
+     "kind": "Goal"
+    },
+    {
+     "min": "88",
+     "team": "Manchester United",
+     "player": "Luke Shaw",
+     "assist": "Bryan Mbeumo",
+     "kind": "Goal"
+    }
+   ],
+   "cards": [
+    {
+     "min": "37",
+     "team": "Newcastle United",
+     "player": "William Osula",
+     "kind": "Yellow"
+    },
+    {
+     "min": "40",
+     "team": "Newcastle United",
+     "player": "Jacob Ramsey",
+     "kind": "Yellow"
+    },
+    {
+     "min": "47",
+     "team": "Manchester United",
+     "player": "Matthijs de Ligt",
+     "kind": "Yellow"
+    },
+    {
+     "min": "55",
+     "team": "Newcastle United",
+     "player": "Lewis Hall",
+     "kind": "Yellow"
+    },
+    {
+     "min": "63",
+     "team": "Manchester United",
+     "player": "Bruno Fernandes",
+     "kind": "Yellow"
+    },
+    {
+     "min": "82",
+     "team": "Manchester United",
+     "player": "Andrey Santos",
+     "kind": "Yellow"
+    }
+   ],
+   "lineups": [
+    {
+     "team": "Newcastle United",
+     "side": "home",
+     "formation": "4-2-3-1",
+     "players": [
+      {
+       "id": "319267",
+       "name": "Lukás Hornícek",
+       "no": "21",
+       "pos": "G",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "198138",
+       "name": "Dan Burn",
+       "no": "33",
+       "pos": "CD-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "303444",
+       "name": "Malick Thiaw",
+       "no": "12",
+       "pos": "CD-R",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "106139",
+       "name": "Lewis Hall",
+       "no": "3",
+       "pos": "LB",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "308979",
+       "name": "Amar Dedic",
+       "no": "37",
+       "pos": "RB",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "259517",
+       "name": "Joe Willock",
+       "no": "28",
+       "pos": "AM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "286090",
+       "name": "Jacob Ramsey",
+       "no": "41",
+       "pos": "LM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "349078",
+       "name": "Lewis Miley",
+       "no": "67",
+       "pos": "RM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "319431",
+       "name": "William Osula",
+       "no": "10",
+       "pos": "F",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "243386",
+       "name": "Harvey Barnes",
+       "no": "11",
+       "pos": "AM-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "296622",
+       "name": "Anthony Elanga",
+       "no": "19",
+       "pos": "AM-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "172836",
+       "name": "Jacob Murphy",
+       "no": "23",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "396630",
+       "name": "Aladji Bamba",
+       "no": "8",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "274633",
+       "name": "Sven Botman",
+       "no": "4",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "323986",
+       "name": "Nico González",
+       "no": "6",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "299641",
+       "name": "Tino Livramento",
+       "no": "2",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "359108",
+       "name": "Bazoumana Touré",
+       "no": "17",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "161715",
+       "name": "Nick Pope",
+       "no": "1",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "179233",
+       "name": "Fabian Schär",
+       "no": "5",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "224077",
+       "name": "Yoane Wissa",
+       "no": "9",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      }
+     ]
+    },
+    {
+     "team": "Manchester United",
+     "side": "away",
+     "formation": "4-2-3-1",
+     "players": [
+      {
+       "id": "301425",
+       "name": "Senne Lammens",
+       "no": "1",
+       "pos": "G",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "233937",
+       "name": "Lisandro Martínez",
+       "no": "6",
+       "pos": "CD-L",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "239349",
+       "name": "Matthijs de Ligt",
+       "no": "4",
+       "pos": "CD-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "167127",
+       "name": "Luke Shaw",
+       "no": "23",
+       "pos": "LB",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "340206",
+       "name": "Leny Yoro",
+       "no": "15",
+       "pos": "RB",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "124091",
+       "name": "Bruno Fernandes",
+       "no": "8",
+       "pos": "AM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "328466",
+       "name": "Kobbie Mainoo",
+       "no": "37",
+       "pos": "LM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "193297",
+       "name": "Youri Tielemans",
+       "no": "18",
+       "pos": "RM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "276327",
+       "name": "Joshua Zirkzee",
+       "no": "11",
+       "pos": "F",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "366781",
+       "name": "Patrick Dorgu",
+       "no": "13",
+       "pos": "AM-L",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "291630",
+       "name": "Amad Diallo",
+       "no": "16",
+       "pos": "AM-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "356940",
+       "name": "Harry Amass",
+       "no": "41",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "393138",
+       "name": "Tyler Fletcher",
+       "no": "39",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "231167",
+       "name": "Mason Mount",
+       "no": "7",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "356044",
+       "name": "Ayden Heaven",
+       "no": "26",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "271170",
+       "name": "Bryan Mbeumo",
+       "no": "19",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "259902",
+       "name": "Matheus Cunha",
+       "no": "10",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "130877",
+       "name": "Karl Darlow",
+       "no": "12",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "314858",
+       "name": "Andrey Santos",
+       "no": "17",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "238902",
+       "name": "Diogo Dalot",
+       "no": "2",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "401879210",
