@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-03T08:53Z",
+ "updated": "2026-12-03T22:12Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -132,6 +132,18 @@
    },
    {
     "rank": 8,
+    "team": "Tottenham Hotspur",
+    "p": 13,
+    "w": 5,
+    "d": 4,
+    "l": 4,
+    "gf": 15,
+    "ga": 12,
+    "pts": 19,
+    "zone": null
+   },
+   {
+    "rank": 9,
     "team": "Chelsea",
     "p": 13,
     "w": 6,
@@ -143,7 +155,7 @@
     "zone": null
    },
    {
-    "rank": 9,
+    "rank": 10,
     "team": "Newcastle United",
     "p": 13,
     "w": 5,
@@ -155,7 +167,7 @@
     "zone": null
    },
    {
-    "rank": 10,
+    "rank": 11,
     "team": "Hull City",
     "p": 13,
     "w": 4,
@@ -163,18 +175,6 @@
     "l": 3,
     "gf": 17,
     "ga": 14,
-    "pts": 18,
-    "zone": null
-   },
-   {
-    "rank": 11,
-    "team": "Tottenham Hotspur",
-    "p": 12,
-    "w": 5,
-    "d": 3,
-    "l": 4,
-    "gf": 14,
-    "ga": 11,
     "pts": 18,
     "zone": null
    },
@@ -228,6 +228,18 @@
    },
    {
     "rank": 16,
+    "team": "Fulham",
+    "p": 13,
+    "w": 2,
+    "d": 6,
+    "l": 5,
+    "gf": 13,
+    "ga": 16,
+    "pts": 12,
+    "zone": null
+   },
+   {
+    "rank": 17,
     "team": "Ipswich Town",
     "p": 13,
     "w": 3,
@@ -236,18 +248,6 @@
     "gf": 17,
     "ga": 26,
     "pts": 12,
-    "zone": null
-   },
-   {
-    "rank": 17,
-    "team": "Fulham",
-    "p": 12,
-    "w": 2,
-    "d": 5,
-    "l": 5,
-    "gf": 12,
-    "ga": 15,
-    "pts": 11,
     "zone": null
    },
    {
