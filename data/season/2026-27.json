@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-06T04:08Z",
+ "updated": "2026-12-06T16:16Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -168,18 +168,6 @@
    },
    {
     "rank": 11,
-    "team": "Newcastle United",
-    "p": 13,
-    "w": 5,
-    "d": 4,
-    "l": 4,
-    "gf": 18,
-    "ga": 19,
-    "pts": 19,
-    "zone": null
-   },
-   {
-    "rank": 12,
     "team": "Aston Villa",
     "p": 14,
     "w": 4,
@@ -191,15 +179,27 @@
     "zone": null
    },
    {
+    "rank": 12,
+    "team": "Newcastle United",
+    "p": 14,
+    "w": 5,
+    "d": 4,
+    "l": 5,
+    "gf": 18,
+    "ga": 20,
+    "pts": 19,
+    "zone": null
+   },
+   {
     "rank": 13,
     "team": "Everton",
-    "p": 13,
+    "p": 14,
     "w": 4,
-    "d": 5,
+    "d": 6,
     "l": 4,
-    "gf": 14,
-    "ga": 17,
-    "pts": 17,
+    "gf": 16,
+    "ga": 19,
+    "pts": 18,
     "zone": null
    },
    {
@@ -229,13 +229,13 @@
    {
     "rank": 16,
     "team": "Fulham",
-    "p": 13,
+    "p": 14,
     "w": 2,
-    "d": 6,
+    "d": 7,
     "l": 5,
-    "gf": 13,
-    "ga": 16,
-    "pts": 12,
+    "gf": 15,
+    "ga": 18,
+    "pts": 13,
     "zone": null
    },
    {
@@ -252,6 +252,18 @@
    },
    {
     "rank": 18,
+    "team": "Sunderland",
+    "p": 14,
+    "w": 3,
+    "d": 3,
+    "l": 8,
+    "gf": 10,
+    "ga": 21,
+    "pts": 12,
+    "zone": "Relegation"
+   },
+   {
+    "rank": 19,
     "team": "Manchester United",
     "p": 14,
     "w": 2,
@@ -260,18 +272,6 @@
     "gf": 18,
     "ga": 30,
     "pts": 11,
-    "zone": "Relegation"
-   },
-   {
-    "rank": 19,
-    "team": "Sunderland",
-    "p": 13,
-    "w": 2,
-    "d": 3,
-    "l": 8,
-    "gf": 9,
-    "ga": 21,
-    "pts": 9,
     "zone": "Relegation"
    },
    {
