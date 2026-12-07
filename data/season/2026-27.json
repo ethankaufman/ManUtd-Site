@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-07T04:24Z",
+ "updated": "2026-12-07T20:40Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -33,7 +33,7 @@
    "name": "FA Cup",
    "kind": "cup",
    "has_table": false,
-   "matches": 0
+   "matches": 1
   },
   {
    "slug": "friendlies",
@@ -13437,6 +13437,24 @@
    "neutral": false,
    "note": null,
    "comp": "premier-league"
+  },
+  {
+   "id": "401938986",
+   "espn": "eng.fa",
+   "round": "Third Round",
+   "kick": "2027-01-09T15:00Z",
+   "state": "scheduled",
+   "home": "Chelsea",
+   "away": "Manchester United",
+   "hg": null,
+   "ag": null,
+   "pens": null,
+   "venue": "Stamford Bridge",
+   "city": "London",
+   "att": null,
+   "neutral": false,
+   "note": null,
+   "comp": "fa-cup"
   },
   {
    "id": "401878725",
