@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-13T22:44Z",
+ "updated": "2026-12-15T03:26Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -108,6 +108,18 @@
    },
    {
     "rank": 6,
+    "team": "Hull City",
+    "p": 15,
+    "w": 6,
+    "d": 6,
+    "l": 3,
+    "gf": 21,
+    "ga": 14,
+    "pts": 24,
+    "zone": null
+   },
+   {
+    "rank": 7,
     "team": "Leeds United",
     "p": 15,
     "w": 6,
@@ -119,7 +131,7 @@
     "zone": null
    },
    {
-    "rank": 7,
+    "rank": 8,
     "team": "Chelsea",
     "p": 15,
     "w": 7,
@@ -131,7 +143,7 @@
     "zone": null
    },
    {
-    "rank": 8,
+    "rank": 9,
     "team": "Aston Villa",
     "p": 15,
     "w": 5,
@@ -143,7 +155,7 @@
     "zone": null
    },
    {
-    "rank": 9,
+    "rank": 10,
     "team": "Newcastle United",
     "p": 15,
     "w": 6,
@@ -155,7 +167,7 @@
     "zone": null
    },
    {
-    "rank": 10,
+    "rank": 11,
     "team": "AFC Bournemouth",
     "p": 15,
     "w": 6,
@@ -167,26 +179,14 @@
     "zone": null
    },
    {
-    "rank": 11,
-    "team": "Hull City",
-    "p": 14,
-    "w": 5,
-    "d": 6,
-    "l": 3,
-    "gf": 19,
-    "ga": 14,
-    "pts": 21,
-    "zone": null
-   },
-   {
     "rank": 12,
     "team": "Tottenham Hotspur",
-    "p": 14,
+    "p": 15,
     "w": 5,
     "d": 5,
-    "l": 4,
+    "l": 5,
     "gf": 16,
-    "ga": 13,
+    "ga": 15,
     "pts": 20,
     "zone": null
    },
