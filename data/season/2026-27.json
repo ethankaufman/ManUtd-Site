@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-20T02:05Z",
+ "updated": "2026-12-20T13:09Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -783,9 +783,9 @@
    "slug": "luke-shaw",
    "name": "Luke Shaw",
    "no": "23",
-   "pos": "Defender",
+   "pos": "Midfielder",
    "age": 31,
-   "dob": "1995-07-12",
+   "dob": "1995-11-24",
    "nation": "England",
    "height_cm": 178
   },
@@ -1004,7 +1004,7 @@
    "name": "Jim Thwaites",
    "no": "0",
    "pos": "Midfielder",
-   "age": 18,
+   "age": 19,
    "dob": "2007-12-20",
    "nation": "England",
    "height_cm": null
