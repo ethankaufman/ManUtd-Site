@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-21T02:26Z",
+ "updated": "2026-12-21T16:46Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -783,9 +783,9 @@
    "slug": "luke-shaw",
    "name": "Luke Shaw",
    "no": "23",
-   "pos": "Midfielder",
+   "pos": "Defender",
    "age": 31,
-   "dob": "1995-11-24",
+   "dob": "1995-07-12",
    "nation": "England",
    "height_cm": 178
   },
