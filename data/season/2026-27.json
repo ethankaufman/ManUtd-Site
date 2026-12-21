@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-20T13:09Z",
+ "updated": "2026-12-21T02:26Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -49,13 +49,13 @@
    {
     "rank": 1,
     "team": "Arsenal",
-    "p": 15,
-    "w": 10,
+    "p": 16,
+    "w": 11,
     "d": 4,
     "l": 1,
-    "gf": 25,
-    "ga": 12,
-    "pts": 34,
+    "gf": 28,
+    "ga": 14,
+    "pts": 37,
     "zone": "Champions League"
    },
    {
@@ -72,6 +72,18 @@
    },
    {
     "rank": 3,
+    "team": "Brighton & Hove Albion",
+    "p": 16,
+    "w": 9,
+    "d": 3,
+    "l": 4,
+    "gf": 32,
+    "ga": 11,
+    "pts": 30,
+    "zone": "Champions League"
+   },
+   {
+    "rank": 4,
     "team": "Liverpool",
     "p": 16,
     "w": 8,
@@ -80,18 +92,6 @@
     "gf": 23,
     "ga": 16,
     "pts": 29,
-    "zone": "Champions League"
-   },
-   {
-    "rank": 4,
-    "team": "Brighton & Hove Albion",
-    "p": 15,
-    "w": 8,
-    "d": 3,
-    "l": 4,
-    "gf": 28,
-    "ga": 11,
-    "pts": 27,
     "zone": "Champions League"
    },
    {
@@ -192,11 +192,11 @@
    },
    {
     "rank": 13,
-    "team": "Everton",
-    "p": 15,
+    "team": "Nottingham Forest",
+    "p": 16,
     "w": 4,
     "d": 6,
-    "l": 5,
+    "l": 6,
     "gf": 17,
     "ga": 21,
     "pts": 18,
@@ -204,6 +204,18 @@
    },
    {
     "rank": 14,
+    "team": "Everton",
+    "p": 16,
+    "w": 4,
+    "d": 6,
+    "l": 6,
+    "gf": 18,
+    "ga": 23,
+    "pts": 18,
+    "zone": null
+   },
+   {
+    "rank": 15,
     "team": "Coventry City",
     "p": 16,
     "w": 5,
@@ -215,19 +227,19 @@
     "zone": null
    },
    {
-    "rank": 15,
-    "team": "Nottingham Forest",
-    "p": 15,
+    "rank": 16,
+    "team": "Sunderland",
+    "p": 16,
     "w": 3,
-    "d": 6,
-    "l": 6,
-    "gf": 15,
-    "ga": 20,
-    "pts": 15,
+    "d": 5,
+    "l": 8,
+    "gf": 14,
+    "ga": 25,
+    "pts": 14,
     "zone": null
    },
    {
-    "rank": 16,
+    "rank": 17,
     "team": "Fulham",
     "p": 16,
     "w": 2,
@@ -239,50 +251,38 @@
     "zone": null
    },
    {
-    "rank": 17,
-    "team": "Sunderland",
-    "p": 15,
-    "w": 3,
-    "d": 4,
-    "l": 8,
-    "gf": 12,
-    "ga": 23,
-    "pts": 13,
-    "zone": null
-   },
-   {
     "rank": 18,
-    "team": "Ipswich Town",
-    "p": 15,
+    "team": "Crystal Palace",
+    "p": 16,
     "w": 3,
     "d": 3,
-    "l": 9,
-    "gf": 18,
-    "ga": 31,
+    "l": 10,
+    "gf": 22,
+    "ga": 38,
     "pts": 12,
     "zone": "Relegation"
    },
    {
     "rank": 19,
-    "team": "Manchester United",
-    "p": 15,
-    "w": 2,
-    "d": 5,
-    "l": 8,
-    "gf": 19,
-    "ga": 32,
-    "pts": 11,
+    "team": "Ipswich Town",
+    "p": 16,
+    "w": 3,
+    "d": 3,
+    "l": 10,
+    "gf": 18,
+    "ga": 35,
+    "pts": 12,
     "zone": "Relegation"
    },
    {
     "rank": 20,
-    "team": "Crystal Palace",
-    "p": 15,
-    "w": 3,
-    "d": 2,
-    "l": 10,
-    "gf": 20,
-    "ga": 36,
+    "team": "Manchester United",
+    "p": 16,
+    "w": 2,
+    "d": 5,
+    "l": 9,
+    "gf": 21,
+    "ga": 35,
     "pts": 11,
     "zone": "Relegation"
    }
@@ -14254,18 +14254,469 @@
    "espn": "eng.1",
    "round": "",
    "kick": "2026-12-20T16:30Z",
-   "state": "scheduled",
+   "state": "finished",
    "home": "Arsenal",
    "away": "Manchester United",
-   "hg": null,
-   "ag": null,
+   "hg": 3,
+   "ag": 2,
    "pens": null,
    "venue": "Emirates Stadium",
    "city": "London",
-   "att": null,
+   "att": 60259,
    "neutral": false,
    "note": null,
-   "comp": "premier-league"
+   "comp": "premier-league",
+   "goals": [
+    {
+     "min": "7",
+     "team": "Arsenal",
+     "player": "Christos Tzolis",
+     "assist": "Gabriel Magalhães",
+     "kind": "Goal"
+    },
+    {
+     "min": "32",
+     "team": "Arsenal",
+     "player": "Piero Hincapié",
+     "assist": "Ben White",
+     "kind": "Goal"
+    },
+    {
+     "min": "45+4",
+     "team": "Manchester United",
+     "player": "Bruno Fernandes",
+     "assist": null,
+     "kind": "Penalty"
+    },
+    {
+     "min": "49",
+     "team": "Arsenal",
+     "player": "Kai Havertz",
+     "assist": "Ben White",
+     "kind": "Goal"
+    },
+    {
+     "min": "52",
+     "team": "Manchester United",
+     "player": "Bruno Fernandes",
+     "assist": "Marcus Rashford",
+     "kind": "Goal"
+    }
+   ],
+   "cards": [
+    {
+     "min": "35",
+     "team": "Manchester United",
+     "player": "Mason Mount",
+     "kind": "Yellow"
+    },
+    {
+     "min": "45+1",
+     "team": "Arsenal",
+     "player": "Christos Tzolis",
+     "kind": "Yellow"
+    },
+    {
+     "min": "45+2",
+     "team": "Arsenal",
+     "player": "Gabriel Magalhães",
+     "kind": "Yellow"
+    },
+    {
+     "min": "64",
+     "team": "Manchester United",
+     "player": "Andrey Santos",
+     "kind": "Yellow"
+    },
+    {
+     "min": "74",
+     "team": "Manchester United",
+     "player": "Marcus Rashford",
+     "kind": "Yellow"
+    },
+    {
+     "min": "83",
+     "team": "Manchester United",
+     "player": "Noussair Mazraoui",
+     "kind": "Yellow"
+    }
+   ],
+   "lineups": [
+    {
+     "team": "Arsenal",
+     "side": "home",
+     "formation": "4-2-3-1",
+     "players": [
+      {
+       "id": "196176",
+       "name": "David Raya",
+       "no": "1",
+       "pos": "G",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "236322",
+       "name": "Gabriel Magalhães",
+       "no": "6",
+       "pos": "CD-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "231859",
+       "name": "Ezri Konsa",
+       "no": "15",
+       "pos": "CD-R",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "292062",
+       "name": "Piero Hincapié",
+       "no": "5",
+       "pos": "LB",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "241077",
+       "name": "Ben White",
+       "no": "4",
+       "pos": "RB",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "203669",
+       "name": "Martin Ødegaard",
+       "no": "8",
+       "pos": "AM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "218522",
+       "name": "Bruno Guimarães",
+       "no": "39",
+       "pos": "LM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "238262",
+       "name": "Declan Rice",
+       "no": "41",
+       "pos": "RM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "231182",
+       "name": "Kai Havertz",
+       "no": "29",
+       "pos": "F",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "303793",
+       "name": "Christos Tzolis",
+       "no": "17",
+       "pos": "AM-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "293236",
+       "name": "Noni Madueke",
+       "no": "20",
+       "pos": "AM-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "251400",
+       "name": "Eberechi Eze",
+       "no": "10",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "209581",
+       "name": "Mikel Merino",
+       "no": "23",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "169532",
+       "name": "Kepa Arrizabalaga",
+       "no": "13",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "287266",
+       "name": "Martín Zubimendi",
+       "no": "36",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "282716",
+       "name": "Jurriën Timber",
+       "no": "12",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "277385",
+       "name": "William Saliba",
+       "no": "2",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "258906",
+       "name": "Viktor Gyökeres",
+       "no": "14",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "298329",
+       "name": "Riccardo Calafiori",
+       "no": "33",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "397263",
+       "name": "Max Dowman",
+       "no": "56",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      }
+     ]
+    },
+    {
+     "team": "Manchester United",
+     "side": "away",
+     "formation": "4-2-3-1",
+     "players": [
+      {
+       "id": "301425",
+       "name": "Senne Lammens",
+       "no": "1",
+       "pos": "G",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "167127",
+       "name": "Luke Shaw",
+       "no": "23",
+       "pos": "CD-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "157073",
+       "name": "Harry Maguire",
+       "no": "5",
+       "pos": "CD-R",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "238902",
+       "name": "Diogo Dalot",
+       "no": "2",
+       "pos": "LB",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "239350",
+       "name": "Noussair Mazraoui",
+       "no": "3",
+       "pos": "RB",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "124091",
+       "name": "Bruno Fernandes",
+       "no": "8",
+       "pos": "AM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "314858",
+       "name": "Andrey Santos",
+       "no": "17",
+       "pos": "LM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "328466",
+       "name": "Kobbie Mainoo",
+       "no": "37",
+       "pos": "RM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "230945",
+       "name": "Marcus Rashford",
+       "no": "9",
+       "pos": "F",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "231167",
+       "name": "Mason Mount",
+       "no": "7",
+       "pos": "AM-L",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "271170",
+       "name": "Bryan Mbeumo",
+       "no": "19",
+       "pos": "AM-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "259902",
+       "name": "Matheus Cunha",
+       "no": "10",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "366781",
+       "name": "Patrick Dorgu",
+       "no": "13",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "356044",
+       "name": "Ayden Heaven",
+       "no": "26",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "193297",
+       "name": "Youri Tielemans",
+       "no": "18",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "291630",
+       "name": "Amad Diallo",
+       "no": "16",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "397133",
+       "name": "Reece Munro",
+       "no": "55",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "358180",
+       "name": "Shea Lacey",
+       "no": "31",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "276327",
+       "name": "Joshua Zirkzee",
+       "no": "11",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "130877",
+       "name": "Karl Darlow",
+       "no": "12",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "401879195",
