@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-21T16:46Z",
+ "updated": "2026-12-22T04:02Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -120,6 +120,18 @@
    },
    {
     "rank": 7,
+    "team": "Aston Villa",
+    "p": 16,
+    "w": 6,
+    "d": 7,
+    "l": 3,
+    "gf": 29,
+    "ga": 23,
+    "pts": 25,
+    "zone": null
+   },
+   {
+    "rank": 8,
     "team": "Newcastle United",
     "p": 16,
     "w": 7,
@@ -131,7 +143,7 @@
     "zone": null
    },
    {
-    "rank": 8,
+    "rank": 9,
     "team": "Hull City",
     "p": 16,
     "w": 6,
@@ -143,19 +155,19 @@
     "zone": null
    },
    {
-    "rank": 9,
+    "rank": 10,
     "team": "Chelsea",
-    "p": 15,
+    "p": 16,
     "w": 7,
     "d": 2,
-    "l": 6,
+    "l": 7,
     "gf": 30,
-    "ga": 27,
+    "ga": 29,
     "pts": 23,
     "zone": null
    },
    {
-    "rank": 10,
+    "rank": 11,
     "team": "AFC Bournemouth",
     "p": 16,
     "w": 6,
@@ -164,18 +176,6 @@
     "gf": 22,
     "ga": 22,
     "pts": 23,
-    "zone": null
-   },
-   {
-    "rank": 11,
-    "team": "Aston Villa",
-    "p": 15,
-    "w": 5,
-    "d": 7,
-    "l": 3,
-    "gf": 27,
-    "ga": 23,
-    "pts": 22,
     "zone": null
    },
    {
