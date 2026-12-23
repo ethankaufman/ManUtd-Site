@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-22T14:53Z",
+ "updated": "2026-12-23T03:29Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -14902,7 +14902,7 @@
    "id": "401879148",
    "espn": "eng.1",
    "round": "",
-   "kick": "2027-02-06T15:00Z",
+   "kick": "2027-02-06T17:30Z",
    "state": "scheduled",
    "home": "Manchester United",
    "away": "Chelsea",
@@ -14920,7 +14920,7 @@
    "id": "401879142",
    "espn": "eng.1",
    "round": "",
-   "kick": "2027-02-10T20:00Z",
+   "kick": "2027-02-09T20:15Z",
    "state": "scheduled",
    "home": "Manchester United",
    "away": "Brighton & Hove Albion",
@@ -14938,7 +14938,7 @@
    "id": "401879134",
    "espn": "eng.1",
    "round": "",
-   "kick": "2027-02-20T15:00Z",
+   "kick": "2027-02-21T16:30Z",
    "state": "scheduled",
    "home": "Nottingham Forest",
    "away": "Manchester United",
@@ -14956,7 +14956,7 @@
    "id": "401878697",
    "espn": "eng.1",
    "round": "",
-   "kick": "2027-02-27T15:00Z",
+   "kick": "2027-02-28T16:30Z",
    "state": "scheduled",
    "home": "Manchester United",
    "away": "Arsenal",
