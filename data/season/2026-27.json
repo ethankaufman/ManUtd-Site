@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-27T02:42Z",
+ "updated": "2026-12-28T03:03Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -49,13 +49,13 @@
    {
     "rank": 1,
     "team": "Arsenal",
-    "p": 16,
+    "p": 17,
     "w": 11,
-    "d": 4,
+    "d": 5,
     "l": 1,
-    "gf": 28,
-    "ga": 14,
-    "pts": 37,
+    "gf": 29,
+    "ga": 15,
+    "pts": 38,
     "zone": "Champions League"
    },
    {
@@ -132,6 +132,18 @@
    },
    {
     "rank": 8,
+    "team": "Chelsea",
+    "p": 17,
+    "w": 8,
+    "d": 2,
+    "l": 7,
+    "gf": 33,
+    "ga": 30,
+    "pts": 26,
+    "zone": null
+   },
+   {
+    "rank": 9,
     "team": "Hull City",
     "p": 17,
     "w": 6,
@@ -143,7 +155,7 @@
     "zone": null
    },
    {
-    "rank": 9,
+    "rank": 10,
     "team": "Newcastle United",
     "p": 17,
     "w": 7,
@@ -152,18 +164,6 @@
     "gf": 26,
     "ga": 23,
     "pts": 25,
-    "zone": null
-   },
-   {
-    "rank": 10,
-    "team": "Chelsea",
-    "p": 16,
-    "w": 7,
-    "d": 2,
-    "l": 7,
-    "gf": 30,
-    "ga": 29,
-    "pts": 23,
     "zone": null
    },
    {
@@ -193,12 +193,12 @@
    {
     "rank": 13,
     "team": "Nottingham Forest",
-    "p": 16,
+    "p": 17,
     "w": 4,
     "d": 6,
-    "l": 6,
+    "l": 7,
     "gf": 17,
-    "ga": 21,
+    "ga": 23,
     "pts": 18,
     "zone": null
    },
@@ -229,17 +229,29 @@
    {
     "rank": 16,
     "team": "Coventry City",
-    "p": 16,
+    "p": 17,
     "w": 5,
     "d": 1,
-    "l": 10,
-    "gf": 17,
-    "ga": 34,
+    "l": 11,
+    "gf": 18,
+    "ga": 37,
     "pts": 16,
     "zone": null
    },
    {
     "rank": 17,
+    "team": "Manchester United",
+    "p": 17,
+    "w": 3,
+    "d": 5,
+    "l": 9,
+    "gf": 23,
+    "ga": 35,
+    "pts": 14,
+    "zone": null
+   },
+   {
+    "rank": 18,
     "team": "Fulham",
     "p": 17,
     "w": 2,
@@ -248,10 +260,22 @@
     "gf": 15,
     "ga": 27,
     "pts": 13,
-    "zone": null
+    "zone": "Relegation"
    },
    {
-    "rank": 18,
+    "rank": 19,
+    "team": "Crystal Palace",
+    "p": 17,
+    "w": 3,
+    "d": 4,
+    "l": 10,
+    "gf": 23,
+    "ga": 39,
+    "pts": 13,
+    "zone": "Relegation"
+   },
+   {
+    "rank": 20,
     "team": "Ipswich Town",
     "p": 17,
     "w": 3,
@@ -260,30 +284,6 @@
     "gf": 18,
     "ga": 35,
     "pts": 13,
-    "zone": "Relegation"
-   },
-   {
-    "rank": 19,
-    "team": "Crystal Palace",
-    "p": 16,
-    "w": 3,
-    "d": 3,
-    "l": 10,
-    "gf": 22,
-    "ga": 38,
-    "pts": 12,
-    "zone": "Relegation"
-   },
-   {
-    "rank": 20,
-    "team": "Manchester United",
-    "p": 16,
-    "w": 2,
-    "d": 5,
-    "l": 9,
-    "gf": 21,
-    "ga": 35,
-    "pts": 11,
     "zone": "Relegation"
    }
   ],
@@ -14723,18 +14723,436 @@
    "espn": "eng.1",
    "round": "",
    "kick": "2026-12-27T16:30Z",
-   "state": "scheduled",
+   "state": "finished",
    "home": "Manchester United",
    "away": "Nottingham Forest",
-   "hg": null,
-   "ag": null,
+   "hg": 2,
+   "ag": 0,
    "pens": null,
    "venue": "Old Trafford",
    "city": "Manchester",
-   "att": null,
+   "att": 74118,
    "neutral": false,
    "note": null,
-   "comp": "premier-league"
+   "comp": "premier-league",
+   "goals": [
+    {
+     "min": "47",
+     "team": "Manchester United",
+     "player": "Youri Tielemans",
+     "assist": null,
+     "kind": "Goal"
+    },
+    {
+     "min": "51",
+     "team": "Manchester United",
+     "player": "Marcus Rashford",
+     "assist": "Bruno Fernandes",
+     "kind": "Goal"
+    }
+   ],
+   "cards": [
+    {
+     "min": "28",
+     "team": "Manchester United",
+     "player": "Bruno Fernandes",
+     "kind": "Yellow"
+    },
+    {
+     "min": "49",
+     "team": "Nottingham Forest",
+     "player": "Liam Delap",
+     "kind": "Yellow"
+    },
+    {
+     "min": "54",
+     "team": "Manchester United",
+     "player": "Harry Maguire",
+     "kind": "Yellow"
+    },
+    {
+     "min": "54",
+     "team": "Nottingham Forest",
+     "player": "Ousmane Diomande",
+     "kind": "Yellow"
+    }
+   ],
+   "lineups": [
+    {
+     "team": "Manchester United",
+     "side": "home",
+     "formation": "4-2-3-1",
+     "players": [
+      {
+       "id": "301425",
+       "name": "Senne Lammens",
+       "no": "1",
+       "pos": "G",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "167127",
+       "name": "Luke Shaw",
+       "no": "23",
+       "pos": "CD-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "157073",
+       "name": "Harry Maguire",
+       "no": "5",
+       "pos": "CD-R",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "366781",
+       "name": "Patrick Dorgu",
+       "no": "13",
+       "pos": "LB",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "239350",
+       "name": "Noussair Mazraoui",
+       "no": "3",
+       "pos": "RB",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "124091",
+       "name": "Bruno Fernandes",
+       "no": "8",
+       "pos": "AM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "328466",
+       "name": "Kobbie Mainoo",
+       "no": "37",
+       "pos": "LM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "193297",
+       "name": "Youri Tielemans",
+       "no": "18",
+       "pos": "RM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "230945",
+       "name": "Marcus Rashford",
+       "no": "9",
+       "pos": "F",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "231167",
+       "name": "Mason Mount",
+       "no": "7",
+       "pos": "AM-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "271170",
+       "name": "Bryan Mbeumo",
+       "no": "19",
+       "pos": "AM-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "356044",
+       "name": "Ayden Heaven",
+       "no": "26",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "276327",
+       "name": "Joshua Zirkzee",
+       "no": "11",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "358180",
+       "name": "Shea Lacey",
+       "no": "31",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "397133",
+       "name": "Reece Munro",
+       "no": "55",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "393138",
+       "name": "Tyler Fletcher",
+       "no": "39",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "314858",
+       "name": "Andrey Santos",
+       "no": "17",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "291630",
+       "name": "Amad Diallo",
+       "no": "16",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "238902",
+       "name": "Diogo Dalot",
+       "no": "2",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "130877",
+       "name": "Karl Darlow",
+       "no": "12",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      }
+     ]
+    },
+    {
+     "team": "Nottingham Forest",
+     "side": "away",
+     "formation": "3-4-2-1",
+     "players": [
+      {
+       "id": "179497",
+       "name": "Matz Sels",
+       "no": "26",
+       "pos": "G",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "343964",
+       "name": "Ousmane Diomande",
+       "no": "2",
+       "pos": "CD",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "338894",
+       "name": "Murillo",
+       "no": "5",
+       "pos": "CD-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "338876",
+       "name": "Jair Cunha",
+       "no": "23",
+       "pos": "CD-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "238886",
+       "name": "Xaver Schlager",
+       "no": "21",
+       "pos": "CM-L",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "213718",
+       "name": "Ibrahim Sangaré",
+       "no": "6",
+       "pos": "CM-R",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "303765",
+       "name": "Luca Netz",
+       "no": "25",
+       "pos": "LM",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "146679",
+       "name": "Daniel Muñoz",
+       "no": "27",
+       "pos": "RM",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "307114",
+       "name": "Liam Delap",
+       "no": "19",
+       "pos": "F",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "243396",
+       "name": "Morgan Gibbs-White",
+       "no": "10",
+       "pos": "CF-L",
+       "start": true,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "275842",
+       "name": "Dan Ndoye",
+       "no": "14",
+       "pos": "CF-R",
+       "start": true,
+       "on": false,
+       "off": true
+      },
+      {
+       "id": "238990",
+       "name": "Nikola Milenkovic",
+       "no": "31",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "298518",
+       "name": "James McAtee",
+       "no": "24",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "233241",
+       "name": "John Victor",
+       "no": "12",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "291638",
+       "name": "Neco Williams",
+       "no": "3",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "261419",
+       "name": "Callum Hudson-Odoi",
+       "no": "7",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "296321",
+       "name": "Arnaud Kalimuendo",
+       "no": "15",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "241253",
+       "name": "Ryan Yates",
+       "no": "22",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      },
+      {
+       "id": "287869",
+       "name": "Igor Jesus",
+       "no": "11",
+       "pos": "SUB",
+       "start": false,
+       "on": true,
+       "off": false
+      },
+      {
+       "id": "206227",
+       "name": "Ola Aina",
+       "no": "34",
+       "pos": "SUB",
+       "start": false,
+       "on": false,
+       "off": false
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "401879188",
