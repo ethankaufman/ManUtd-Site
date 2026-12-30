@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-28T03:03Z",
+ "updated": "2026-12-30T03:36Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -61,29 +61,41 @@
    {
     "rank": 2,
     "team": "Manchester City",
-    "p": 17,
+    "p": 18,
     "w": 10,
-    "d": 4,
+    "d": 5,
     "l": 3,
     "gf": 34,
     "ga": 22,
-    "pts": 34,
+    "pts": 35,
     "zone": "Champions League"
    },
    {
     "rank": 3,
     "team": "Brighton & Hove Albion",
-    "p": 17,
+    "p": 18,
     "w": 10,
-    "d": 3,
+    "d": 4,
     "l": 4,
-    "gf": 36,
-    "ga": 11,
-    "pts": 33,
+    "gf": 37,
+    "ga": 12,
+    "pts": 34,
     "zone": "Champions League"
    },
    {
     "rank": 4,
+    "team": "Leeds United",
+    "p": 18,
+    "w": 8,
+    "d": 6,
+    "l": 4,
+    "gf": 27,
+    "ga": 14,
+    "pts": 30,
+    "zone": "Champions League"
+   },
+   {
+    "rank": 5,
     "team": "Liverpool",
     "p": 17,
     "w": 8,
@@ -92,10 +104,10 @@
     "gf": 24,
     "ga": 17,
     "pts": 30,
-    "zone": "Champions League"
+    "zone": "Europa League"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "team": "Aston Villa",
     "p": 17,
     "w": 7,
@@ -104,18 +116,6 @@
     "gf": 31,
     "ga": 23,
     "pts": 28,
-    "zone": "Europa League"
-   },
-   {
-    "rank": 6,
-    "team": "Leeds United",
-    "p": 17,
-    "w": 7,
-    "d": 6,
-    "l": 4,
-    "gf": 22,
-    "ga": 14,
-    "pts": 27,
     "zone": null
    },
    {
@@ -144,18 +144,6 @@
    },
    {
     "rank": 9,
-    "team": "Hull City",
-    "p": 17,
-    "w": 6,
-    "d": 7,
-    "l": 4,
-    "gf": 23,
-    "ga": 17,
-    "pts": 25,
-    "zone": null
-   },
-   {
-    "rank": 10,
     "team": "Newcastle United",
     "p": 17,
     "w": 7,
@@ -167,15 +155,27 @@
     "zone": null
    },
    {
+    "rank": 10,
+    "team": "Hull City",
+    "p": 18,
+    "w": 6,
+    "d": 7,
+    "l": 5,
+    "gf": 23,
+    "ga": 22,
+    "pts": 25,
+    "zone": null
+   },
+   {
     "rank": 11,
     "team": "Tottenham Hotspur",
-    "p": 17,
+    "p": 18,
     "w": 6,
-    "d": 5,
+    "d": 6,
     "l": 6,
-    "gf": 18,
-    "ga": 17,
-    "pts": 23,
+    "gf": 19,
+    "ga": 18,
+    "pts": 24,
     "zone": null
    },
    {
@@ -192,6 +192,18 @@
    },
    {
     "rank": 13,
+    "team": "Everton",
+    "p": 18,
+    "w": 4,
+    "d": 7,
+    "l": 7,
+    "gf": 18,
+    "ga": 25,
+    "pts": 19,
+    "zone": null
+   },
+   {
+    "rank": 14,
     "team": "Nottingham Forest",
     "p": 17,
     "w": 4,
@@ -199,18 +211,6 @@
     "l": 7,
     "gf": 17,
     "ga": 23,
-    "pts": 18,
-    "zone": null
-   },
-   {
-    "rank": 14,
-    "team": "Everton",
-    "p": 17,
-    "w": 4,
-    "d": 6,
-    "l": 7,
-    "gf": 18,
-    "ga": 25,
     "pts": 18,
     "zone": null
    },
