@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-01T15:42Z",
+ "updated": "2027-01-02T03:35Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -76,6 +76,18 @@
    },
    {
     "rank": 4,
+    "team": "Leeds United",
+    "p": 19,
+    "w": 9,
+    "d": 6,
+    "l": 4,
+    "gf": 30,
+    "ga": 15,
+    "pts": 33,
+    "zone": "Champions League"
+   },
+   {
+    "rank": 5,
     "team": "Liverpool",
     "p": 18,
     "w": 9,
@@ -84,18 +96,6 @@
     "gf": 29,
     "ga": 19,
     "pts": 33,
-    "zone": "Champions League"
-   },
-   {
-    "rank": 5,
-    "team": "Leeds United",
-    "p": 18,
-    "w": 8,
-    "d": 6,
-    "l": 4,
-    "gf": 27,
-    "ga": 14,
-    "pts": 30,
     "zone": "Europa League"
    },
    {
@@ -197,12 +197,12 @@
    {
     "rank": 14,
     "team": "Everton",
-    "p": 18,
+    "p": 19,
     "w": 4,
     "d": 7,
-    "l": 7,
-    "gf": 18,
-    "ga": 25,
+    "l": 8,
+    "gf": 19,
+    "ga": 28,
     "pts": 19,
     "zone": null
    },
