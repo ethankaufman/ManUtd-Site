@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2027-01-02T03:35Z",
+ "updated": "2027-01-02T14:21Z",
  "source": "ESPN public soccer service (unofficial)",
  "competitions": [
   {
@@ -775,9 +775,9 @@
    "slug": "luke-shaw",
    "name": "Luke Shaw",
    "no": "23",
-   "pos": "Defender",
+   "pos": "Midfielder",
    "age": 31,
-   "dob": "1995-07-12",
+   "dob": "1995-11-24",
    "nation": "England",
    "height_cm": 178
   },
@@ -12563,11 +12563,11 @@
    "espn": "eng.1",
    "round": "",
    "kick": "2027-01-02T12:30Z",
-   "state": "scheduled",
+   "state": "live",
    "home": "Brighton & Hove Albion",
    "away": "Manchester United",
-   "hg": null,
-   "ag": null,
+   "hg": 4,
+   "ag": 2,
    "pens": null,
    "venue": "American Express Stadium",
    "city": "Falmer",
